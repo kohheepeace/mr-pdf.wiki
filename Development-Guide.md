@@ -7,7 +7,7 @@ git clone https://github.com/kohheepeace/mr-pdf.git
 Change branch and commit
 
 ```bash
-git checkout -b your-branch-name
+git checkout -b hot-fix
 
 ...
 implement new feature, fix a bug, etc...
@@ -34,6 +34,13 @@ For example,
 ```bash
 node lib/cli.js --initialDocURLs="https://docusaurus.io/docs/" --contentSelector="article" --paginationSelector="a.pagination-nav__link--next" --excludeSelectors=".theme-doc-breadcrumbs,a.theme-edit-this-page" --coverImage="https://docusaurus.io/img/docusaurus.png" --coverTitle="Docusaurus v2"
 ```
+
+## Push your commit
+```bash
+git push origin hot-fix
+```
+
+Then, go to [https://github.com/kohheepeace/mr-pdf](https://github.com/kohheepeace/mr-pdf) and Request PR.
 
 
 ## Refs
